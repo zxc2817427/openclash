@@ -4,6 +4,7 @@ payload:
   - DOMAIN-KEYWORD,githubusercontent
   - DOMAIN-KEYWORD,m-team
   - DOMAIN-KEYWORD,minimax
+  - DOMAIN-SUFFIX,linux.do
   - DOMAIN-SUFFIX,micuapi.ai
   - DOMAIN-SUFFIX,v2ex.com
   - DOMAIN-SUFFIX,kuaileshifu.com
