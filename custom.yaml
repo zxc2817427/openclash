@@ -2,6 +2,7 @@
 
 payload:
   - DOMAIN-KEYWORD,githubusercontent
+  - DOMAIN-KEYWORD,oracle
   - DOMAIN-KEYWORD,m-team
   - DOMAIN-KEYWORD,minimax
   - DOMAIN-SUFFIX,linux.do 
